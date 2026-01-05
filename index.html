@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art & Build — Дизайн и Ремонт под ключ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0f0f0f;
+            color: #e5e5e5;
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .accent-gold { color: #c5a059; }
+        .bg-gold { background-color: #c5a059; }
+        .border-gold { border-color: #c5a059; }
+        .card-dark { background-color: #1a1a1a; }
+        .gradient-overlay {
+            background: linear-gradient(to bottom, rgba(15, 15, 15, 0.7), #0f0f0f);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=2000" alt="Интерьер" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 gradient-overlay"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4" data-aos="fade-up">
+            <h1 class="text-5xl md:text-7xl mb-6">Создаем интерьеры, <br><span class="accent-gold">в которых хочется жить</span></h1>
+            <p class="text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto mb-10">
+                Дизайн-проекты и ремонт «под ключ» с полной меблировкой. От идеи до тапочек на пороге.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#contact" class="bg-gold text-black px-8 py-4 font-bold rounded-sm hover:bg-opacity-90 transition">Рассчитать стоимость</a>
+                <a href="#services" class="border border-white px-8 py-4 font-bold rounded-sm hover:bg-white hover:text-black transition">Услуги</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-4 bg-[#0a0a0a]">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-dark p-8 border-t-2 border-gold" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-2xl mb-4">Дизайн-проект</h3>
+                    <p class="text-4xl font-bold mb-4">3 000 ₽<span class="text-sm text-gray-500">/м²</span></p>
+                    <ul class="text-gray-400 space-y-2 mb-6">
+                        <li>• Техническая документация</li>
+                        <li>• 3D визуализация</li>
+                        <li>• Подбор материалов</li>
+                    </ul>
+                    <span class="text-xs text-gold uppercase tracking-widest">Доступно отдельно</span>
+                </div>
+                <div class="card-dark p-8 border-t-2 border-gold scale-105" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-2xl mb-4">Ремонт под ключ</h3>
+                    <p class="text-4xl font-bold mb-4">от 35 000 ₽<span class="text-sm text-gray-500">/м²</span></p>
+                    <ul class="text-gray-400 space-y-2 mb-6">
+                        <li>• Все виды работ</li>
+                        <li>• Черновые материалы</li>
+                        <li>• Авторский надзор</li>
+                    </ul>
+                    <span class="text-xs text-gold uppercase tracking-widest">Самый популярный выбор</span>
+                </div>
+                <div class="card-dark p-8 border-t-2 border-gold" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-2xl mb-4">Меблировка</h3>
+                    <p class="text-4xl font-bold mb-4">Индивидуально</p>
+                    <ul class="text-gray-400 space-y-2 mb-6">
+                        <li>• Прямые поставки</li>
+                        <li>• Собственное производство</li>
+                        <li>• Сборка и установка</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl text-center mb-16 italic">Схема работы</h2>
+            <div class="space-y-12">
+                <div class="flex flex-col md:flex-row gap-8 items-start" data-aos="fade-right">
+                    <div class="text-6xl font-bold text-gray-800">01</div>
+                    <div>
+                        <h4 class="text-2xl font-semibold mb-2 italic">Договор и юридическая чистота</h4>
+                        <p class="text-gray-400 text-lg">Фиксируем стоимость и сроки. Никаких скрытых платежей в процессе реализации.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-8 items-start" data-aos="fade-right" data-aos-delay="100">
+                    <div class="text-6xl font-bold text-gray-800">02</div>
+                    <div>
+                        <h4 class="text-2xl font-semibold mb-2 italic">Точный замер</h4>
+                        <p class="text-gray-400 text-lg">Выезд инженера на объект. Изучаем особенности стен, коммуникаций и освещения.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-8 items-start" data-aos="fade-right" data-aos-delay="200">
+                    <div class="text-6xl font-bold text-gray-800">03</div>
+                    <div>
+                        <h4 class="text-2xl font-semibold mb-2 italic">Проект</h4>
+                        <p class="text-gray-400 text-lg">Создаем планировку и 3D-визуализацию, подбирая решения под ваш бюджет.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-8 items-start" data-aos="fade-right" data-aos-delay="300">
+                    <div class="text-6xl font-bold text-gray-800">04</div>
+                    <div>
+                        <h4 class="text-2xl font-semibold mb-2 italic">Ремонтные работы</h4>
+                        <p class="text-gray-400 text-lg">Профессиональные бригады реализуют проект «от и до» под нашим контролем.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-4 bg-[#111]">
+        <div class="max-w-xl mx-auto text-center">
+            <h2 class="text-4xl mb-4 italic">Обсудим ваш проект?</h2>
+            <p class="text-gray-400 mb-10">Оставьте заявку, и мы подготовим предварительный расчет стоимости.</p>
+            
+            <form action="https://formspree.io/f/sellscomseo@gmail.com" method="POST" class="space-y-4">
+                <input type="text" name="name" placeholder="Ваше имя" required class="w-full bg-transparent border border-gray-700 p-4 focus:border-gold outline-none transition">
+                <input type="email" name="email" placeholder="Email" required class="w-full bg-transparent border border-gray-700 p-4 focus:border-gold outline-none transition">
+                <input type="text" name="area" placeholder="Площадь объекта (м²)" class="w-full bg-transparent border border-gray-700 p-4 focus:border-gold outline-none transition">
+                <textarea name="message" placeholder="Ваши пожелания" rows="4" class="w-full bg-transparent border border-gray-700 p-4 focus:border-gold outline-none transition"></textarea>
+                <button type="submit" class="w-full bg-gold text-black font-bold py-4 hover:bg-opacity-90 transition uppercase tracking-widest">Отправить заявку</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-600 border-t border-gray-900 text-sm">
+        <p>&copy; 2024 Art & Build. Премиальный дизайн и ремонт.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
